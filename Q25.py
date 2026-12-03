@@ -3,10 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def string_length(text):
-    count = 0
-    for ch in text:
-        count += 1
-    return count
-
-print("Length =", string_length(input("Enter a string: ")))
+file = open("wplus_demo.txt", "w+")
+file.write("Python file handling")
+file.seek(0)
+print(file.read())
+file.close()

@@ -3,9 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = int("25")
-b = float("4.5")
-c = str(100)
-print(a, type(a))
-print(b, type(b))
-print(c, type(c))
+file = open("sample.txt", "r")
+line = file.readline()
+while line:
+    print(line, end="")
+    line = file.readline()
+file.close()

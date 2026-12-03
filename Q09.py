@@ -3,9 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-import math
-angle = float(input("Enter angle in degrees: "))
-radian = math.radians(angle)
-print("Sine =", math.sin(radian))
-print("Cosine =", math.cos(radian))
-print("Tangent =", math.tan(radian))
+word = input("Enter word to search: ")
+file = open("sample.txt", "r")
+for line in file:
+    if word.lower() in line.lower():
+        print(line, end="")
+file.close()

@@ -3,10 +3,14 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def add_numbers(*args):
-    total = 0
-    for n in args:
-        total += n
-    return total
-
-print(add_numbers(10, 20, 30, 40))
+file = open("sample.txt", "r")
+content = file.read()
+upper = lower = 0
+for ch in content:
+    if ch.isupper():
+        upper += 1
+    elif ch.islower():
+        lower += 1
+print("Uppercase =", upper)
+print("Lowercase =", lower)
+file.close()

@@ -3,8 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def greet(name="Student"):
-    print("Hello", name)
-
-greet()
-greet("Abhishek")
+file = open("sample.txt", "r")
+content = file.read().lower()
+count = 0
+for ch in content:
+    if ch in "aeiou":
+        count += 1
+print("Vowels =", count)
+file.close()

@@ -3,9 +3,16 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-from Q50_student_package.arithmetic import add, multiply
-from Q50_student_package.student import welcome
+import os
+filename = "temporary_demo.txt"
+file = open(filename, "w")
+file.write("This is a file handling example.")
+file.close()
 
-print("Addition =", add(10, 20))
-print("Multiplication =", multiply(5, 4))
-print(welcome("Abhishek"))
+file = open(filename, "r")
+print(file.read())
+file.close()
+
+if os.path.exists(filename):
+    os.remove(filename)
+    print("File deleted successfully")

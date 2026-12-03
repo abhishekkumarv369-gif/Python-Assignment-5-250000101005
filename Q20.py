@@ -3,10 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def reverse_string(text):
-    result = ""
-    for ch in text:
-        result = ch + result
-    return result
-
-print(reverse_string(input("Enter a string: ")))
+file = open("numbers.txt", "w")
+for i in range(1, 101):
+    file.write(str(i) + "\n")
+file.close()
+print("Numbers saved")

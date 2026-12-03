@@ -3,16 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def is_prime(n):
-    if n < 2:
-        return False
-    for i in range(2, n):
-        if n % i == 0:
-            return False
-    return True
-
-number = int(input("Enter number: "))
-if is_prime(number):
-    print("Prime")
-else:
-    print("Not prime")
+name = input("Enter name: ")
+roll = input("Enter roll number: ")
+marks = input("Enter marks: ")
+file = open("student_details.txt", "w")
+file.write("Name: " + name + "\n")
+file.write("Roll Number: " + roll + "\n")
+file.write("Marks: " + marks + "\n")
+file.close()

@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-import math
-n = 4.7
-print("Ceil =", math.ceil(n))
-print("Floor =", math.floor(n))
-print("Square root =", math.sqrt(25))
+file = open("sample.txt", "r")
+lines = file.readlines()
+for line in reversed(lines):
+    print(line, end="")
+file.close()

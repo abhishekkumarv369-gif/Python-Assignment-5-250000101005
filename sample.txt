@@ -1,0 +1,4 @@
+Python is a popular programming language.
+Abhishek is learning Python.
+File handling is an important topic.
+This is a sample text file for practice.

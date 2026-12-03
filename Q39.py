@@ -3,11 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-count = 10
+source = open("sample.txt", "r")
+content = source.read()
+source.close()
 
-def change():
-    global count
-    count = count + 5
-
-change()
-print("Updated global value =", count)
+destination = open("reverse.txt", "w")
+destination.write(content[::-1])
+destination.close()
+print("Reversed content saved")

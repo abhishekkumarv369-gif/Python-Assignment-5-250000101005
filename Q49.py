@@ -3,8 +3,13 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-from Q49_marks_module import total_marks, average_marks
-
-marks = [75, 80, 85, 90, 70]
-print("Total marks =", total_marks(marks))
-print("Average marks =", average_marks(marks))
+import os
+old_name = input("Enter text filename: ")
+new_name = input("Enter new filename: ")
+if os.path.isfile(old_name):
+    os.rename(old_name, new_name)
+    file = open(new_name, "r")
+    print(file.read())
+    file.close()
+else:
+    print("File not found")

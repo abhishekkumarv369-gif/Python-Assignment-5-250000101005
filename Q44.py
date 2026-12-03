@@ -3,5 +3,10 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-from math import sqrt
-print("Square root =", sqrt(81))
+import os
+filename = input("Enter filename to delete: ")
+if os.path.isfile(filename):
+    os.remove(filename)
+    print("File deleted")
+else:
+    print("File does not exist")

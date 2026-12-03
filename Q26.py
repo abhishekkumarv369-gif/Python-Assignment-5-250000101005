@@ -3,7 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def product(a, b):
-    return a * b
-
-print("Product =", product(5, 4))
+file = open("aplus_demo.txt", "a+")
+file.write("New line in append mode.\n")
+file.seek(0)
+print(file.read())
+file.close()

@@ -3,7 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def greatest(a, b, c):
-    return max(a, b, c)
-
-print("Greatest =", greatest(12, 45, 20))
+file = open("sample.txt", "r")
+print("Current position =", file.tell())
+file.read(5)
+print("Position after reading 5 characters =", file.tell())
+file.close()

@@ -3,11 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def factorial(n):
-    result = 1
-    for i in range(1, n + 1):
-        result *= i
-    return result
+source = open("sample.txt", "r")
+content = source.read()
+source.close()
 
-number = int(input("Enter number: "))
-print("Factorial =", factorial(number))
+destination = open("copy.txt", "w")
+destination.write(content)
+destination.close()
+print("File copied")

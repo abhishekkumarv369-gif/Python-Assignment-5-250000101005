@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def square_cube(n):
-    print("Square =", n ** 2)
-    print("Cube =", n ** 3)
-
-square_cube(5)
+text = input("Enter text to save: ")
+file = open("user_text.txt", "w")
+file.write(text)
+file.close()
+print("Data saved")

@@ -3,7 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-import math
-n = int(input("Enter a number: "))
-print("Square root =", math.sqrt(n))
-print("Factorial =", math.factorial(n))
+import os
+old_name = input("Enter existing filename: ")
+new_name = input("Enter new filename: ")
+if os.path.exists(old_name):
+    os.rename(old_name, new_name)
+    print("File renamed")
+else:
+    print("File not found")

@@ -3,7 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def add(a, b):
-    print("Sum =", a + b)
-
-add(10, 20)
+names = ["Aman", "Riya", "Abhishek", "Neha", "Rohit"]
+file = open("students.txt", "w")
+for name in names:
+    file.write(name + "\n")
+file.close()
+print("Names written to file")

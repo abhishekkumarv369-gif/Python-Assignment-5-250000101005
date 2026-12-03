@@ -3,7 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def welcome():
-    print("Welcome to Python Programming")
-
-welcome()
+file = open("welcome.txt", "w")
+file.write("Welcome to Python Programming")
+file.close()
+print("File created successfully")

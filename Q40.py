@@ -3,13 +3,15 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def first():
-    value = 10
-    print("First function value =", value)
+file1 = open("sample.txt", "r")
+content1 = file1.read()
+file1.close()
 
-def second():
-    value = 20
-    print("Second function value =", value)
+file2 = open("second.txt", "r")
+content2 = file2.read()
+file2.close()
 
-first()
-second()
+file3 = open("merged.txt", "w")
+file3.write(content1 + "\n" + content2)
+file3.close()
+print("Files merged")

@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def area_circle(radius):
-    return 3.14 * radius * radius
-
-r = float(input("Enter radius: "))
-print("Area =", area_circle(r))
+lines = ["First line\n", "Second line\n", "Third line\n"]
+file = open("lines.txt", "w")
+file.writelines(lines)
+file.close()
+print("Lines written successfully")

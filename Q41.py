@@ -3,7 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-from Q41_square_module import square
-
-number = int(input("Enter a number: "))
-print("Square =", square(number))
+import os
+filename = input("Enter filename: ")
+if os.path.exists(filename):
+    print("File exists")
+else:
+    print("File does not exist")

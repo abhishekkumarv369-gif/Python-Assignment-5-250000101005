@@ -3,5 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20, 30, 40]
-print("Sum =", sum(numbers))
+file = open("sample.txt", "r")
+print(file.read(10))
+file.close()

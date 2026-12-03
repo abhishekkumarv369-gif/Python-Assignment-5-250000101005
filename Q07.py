@@ -3,6 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-import math
-n = int(input("Enter a non-negative integer: "))
-print("Factorial =", math.factorial(n))
+file = open("sample.txt", "r")
+lines = file.readlines()
+print("Lines =", len(lines))
+file.close()

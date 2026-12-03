@@ -3,11 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-number = 100
+source = open("sample.txt", "r")
+content = source.read()
+source.close()
 
-def show():
-    number = 20
-    print("Local number =", number)
-
-show()
-print("Global number =", number)
+destination = open("uppercase.txt", "w")
+destination.write(content.upper())
+destination.close()
+print("Uppercase content saved")

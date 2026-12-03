@@ -3,11 +3,16 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-def greatest(a, b, c):
-    if a >= b and a >= c:
-        return a
-    elif b >= a and b >= c:
-        return b
-    return c
+# Write mode replaces old content.
+file = open("mode_demo.txt", "w")
+file.write("First content")
+file.close()
 
-print("Greatest =", greatest(10, 25, 15))
+# Append mode adds content at the end.
+file = open("mode_demo.txt", "a")
+file.write("\nAdditional content")
+file.close()
+
+file = open("mode_demo.txt", "r")
+print(file.read())
+file.close()
