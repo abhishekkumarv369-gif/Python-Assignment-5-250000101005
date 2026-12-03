@@ -3,8 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20, 30, 20, 40]
-value = int(input("Enter element to remove: "))
-if value in numbers:
-    numbers.remove(value)
-print(numbers)
+def largest(numbers):
+    biggest = numbers[0]
+    for n in numbers:
+        if n > biggest:
+            biggest = n
+    return biggest
+
+print(largest([5, 10, 2, 25, 8]))

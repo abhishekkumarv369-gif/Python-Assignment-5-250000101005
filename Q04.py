@@ -3,8 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-reverse = ""
-for ch in text:
-    reverse = ch + reverse
-print("Reversed string =", reverse)
+a = int("25")
+b = float("4.5")
+c = str(100)
+print(a, type(a))
+print(b, type(b))
+print(c, type(c))

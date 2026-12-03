@@ -3,8 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20]
-numbers.append(30)
-numbers.extend([40, 50])
-numbers.insert(1, 15)
-print(numbers)
+from math import *
+print("Square root =", sqrt(64))
+print("Factorial =", factorial(5))

@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-values = (10, 20, 30)
-print("Original tuple:", values)
-# Tuples cannot be changed directly.
-new_values = values[:1] + (99,) + values[2:]
-print("Modified tuple:", new_values)
+from Q49_marks_module import total_marks, average_marks
+
+marks = [75, 80, 85, 90, 70]
+print("Total marks =", total_marks(marks))
+print("Average marks =", average_marks(marks))

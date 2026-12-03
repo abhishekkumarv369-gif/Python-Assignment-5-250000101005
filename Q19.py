@@ -3,7 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-for ch in text:
-    if text.index(ch) == text.find(ch):
-        print(ch, ":", text.count(ch))
+def palindrome(text):
+    return text == text[::-1]
+
+word = input("Enter a string: ")
+if palindrome(word):
+    print("Palindrome")
+else:
+    print("Not palindrome")

@@ -3,7 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20, 30, 40, 50]
-print("First =", numbers[0])
-print("Last =", numbers[-1])
-print("Middle =", numbers[len(numbers) // 2])
+def greatest(a, b, c):
+    return max(a, b, c)
+
+print("Greatest =", greatest(12, 45, 20))

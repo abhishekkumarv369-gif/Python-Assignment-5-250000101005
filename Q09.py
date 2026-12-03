@@ -3,5 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-print(text.replace(" ", ""))
+import math
+angle = float(input("Enter angle in degrees: "))
+radian = math.radians(angle)
+print("Sine =", math.sin(radian))
+print("Cosine =", math.cos(radian))
+print("Tangent =", math.tan(radian))

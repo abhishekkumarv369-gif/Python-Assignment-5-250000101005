@@ -3,11 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-single = 'Python'
-double = "Programming"
-triple = """This is
-a triple quoted
-string."""
-print(single)
-print(double)
-print(triple)
+def average(numbers):
+    return sum(numbers) / len(numbers)
+
+print("Average =", average([10, 20, 30, 40]))

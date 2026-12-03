@@ -3,7 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = "Hello"
-b = "Python"
-print(a + " " + b)
-print(a * 3)
+def count_vowels(text):
+    count = 0
+    for ch in text.lower():
+        if ch in "aeiou":
+            count += 1
+    return count
+
+print("Vowels =", count_vowels(input("Enter a string: ")))

@@ -3,9 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ").lower()
-count = 0
-for ch in text:
-    if ch in "aeiou":
-        count += 1
-print("Vowels =", count)
+values = [12, 5, 30, 8, 21]
+print("Maximum =", max(values))
+print("Minimum =", min(values))

@@ -3,6 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-sentence = input("Enter a sentence: ")
-words = sentence.split()
-print(words)
+def greatest(a, b, c):
+    if a >= b and a >= c:
+        return a
+    elif b >= a and b >= c:
+        return b
+    return c
+
+print("Greatest =", greatest(10, 25, 15))

@@ -3,5 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-print("Length =", len(text))
+number = -7.568
+print(abs(number))
+print(round(number, 2))
+print(pow(2, 3))

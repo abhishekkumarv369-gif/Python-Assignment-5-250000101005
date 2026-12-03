@@ -3,5 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string with spaces: ")
-print("After strip:", text.strip())
+def square_cube(n):
+    print("Square =", n ** 2)
+    print("Cube =", n ** 3)
+
+square_cube(5)

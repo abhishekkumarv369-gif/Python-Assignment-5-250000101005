@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = (1, 2, 3)
-b = (4, 5)
-print("Concatenation:", a + b)
-print("Repetition:", a * 2)
-print("Slicing:", a[1:])
+import math
+x = 3
+result = math.sqrt(x ** 2 + 4 ** 2)
+print("Result =", result)

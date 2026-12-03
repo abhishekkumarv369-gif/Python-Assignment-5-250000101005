@@ -3,7 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20, 30, 40, 50]
-total = sum(numbers)
-print("Sum =", total)
-print("Average =", total / len(numbers))
+def student(name, branch):
+    print("Name:", name)
+    print("Branch:", branch)
+
+student("Abhishek", "CSE")

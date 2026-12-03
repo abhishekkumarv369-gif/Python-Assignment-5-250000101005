@@ -3,7 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-normal = "C:\\new_folder\\test"
-raw = r"C:\new_folder\test"
-print("Normal string:", normal)
-print("Raw string:", raw)
+def largest(numbers):
+    biggest = numbers[0]
+    for n in numbers:
+        if n > biggest:
+            biggest = n
+    return biggest
+
+print(largest([10, 25, 7, 40, 15]))

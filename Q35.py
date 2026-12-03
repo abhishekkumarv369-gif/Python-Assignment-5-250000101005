@@ -3,8 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [40, 10, 30, 20, 50]
-numbers.sort()
-print("Ascending =", numbers)
-numbers.sort(reverse=True)
-print("Descending =", numbers)
+def calculate(a, b):
+    return a + b, a * b
+
+total, product = calculate(5, 4)
+print("Sum =", total)
+print("Product =", product)

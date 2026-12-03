@@ -3,7 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = [1, 2, 3]
-b = [4, 5, 6]
-merged = a + b
-print(merged)
+count = 10
+
+def change():
+    global count
+    count = count + 5
+
+change()
+print("Updated global value =", count)

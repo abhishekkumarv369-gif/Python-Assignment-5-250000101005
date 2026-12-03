@@ -3,9 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [1, 2, 2, 3, 4, 3, 5]
-unique = []
-for n in numbers:
-    if n not in unique:
-        unique.append(n)
-print(unique)
+number = 100
+
+def show():
+    number = 20
+    print("Local number =", number)
+
+show()
+print("Global number =", number)

@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-numbers = [10, 20, 30, 40]
-value = int(input("Enter value to insert: "))
-position = int(input("Enter index: "))
-numbers.insert(position, value)
-print(numbers)
+def greet(name="Student"):
+    print("Hello", name)
+
+greet()
+greet("Abhishek")

@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-if text == text[::-1]:
-    print("Palindrome")
-else:
-    print("Not a palindrome")
+number = 25
+print("Binary =", bin(number))
+print("Octal =", oct(number))
+print("Hexadecimal =", hex(number))

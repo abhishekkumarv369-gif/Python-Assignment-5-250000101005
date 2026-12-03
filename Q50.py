@@ -3,9 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = {1, 2, 3, 4}
-b = {3, 4, 5, 6}
-print("Union:", a | b)
-print("Intersection:", a & b)
-print("Difference:", a - b)
-print("Symmetric difference:", a ^ b)
+from Q50_student_package.arithmetic import add, multiply
+from Q50_student_package.student import welcome
+
+print("Addition =", add(10, 20))
+print("Multiplication =", multiply(5, 4))
+print(welcome("Abhishek"))

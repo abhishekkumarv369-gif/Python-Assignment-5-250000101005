@@ -3,6 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-text = input("Enter a string: ")
-print("Uppercase:", text.upper())
-print("Lowercase:", text.lower())
+import math
+n = 4.7
+print("Ceil =", math.ceil(n))
+print("Floor =", math.floor(n))
+print("Square root =", math.sqrt(25))
