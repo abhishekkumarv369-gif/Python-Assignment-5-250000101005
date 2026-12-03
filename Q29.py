@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = int(input("Enter a number: "))
-if n % 5 == 0 and n % 11 == 0:
-    print("Divisible by 5 and 11")
-else:
-    print("Not divisible by both")
+numbers = [10, 20, 30, 40, 50]
+total = sum(numbers)
+print("Sum =", total)
+print("Average =", total / len(numbers))

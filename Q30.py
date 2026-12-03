@@ -3,11 +3,12 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-units = int(input("Enter electricity units: "))
-if units <= 100:
-    bill = units * 2
-elif units <= 200:
-    bill = 100 * 2 + (units - 100) * 3
-else:
-    bill = 100 * 2 + 100 * 3 + (units - 200) * 5
-print("Electricity bill =", bill)
+numbers = [1, 2, 3, 4, 5, 6, 7]
+even = odd = 0
+for n in numbers:
+    if n % 2 == 0:
+        even += 1
+    else:
+        odd += 1
+print("Even =", even)
+print("Odd =", odd)

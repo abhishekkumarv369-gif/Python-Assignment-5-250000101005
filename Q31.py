@@ -3,6 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(1, 101):
-    print(i, end=" ")
-print()
+numbers = [10, 20, 30, 40]
+value = int(input("Enter value to insert: "))
+position = int(input("Enter index: "))
+numbers.insert(position, value)
+print(numbers)

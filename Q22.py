@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = int(input("Enter a number: "))
-if n % 2 == 0:
-    print("Even")
-else:
-    print("Odd")
+normal = "C:\\new_folder\\test"
+raw = r"C:\new_folder\test"
+print("Normal string:", normal)
+print("Raw string:", raw)

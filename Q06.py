@@ -3,7 +3,13 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = 17
-b = 5
-print("Normal division =", a / b)
-print("Floor division =", a // b)
+text = input("Enter a string: ")
+upper = 0
+lower = 0
+for ch in text:
+    if ch.isupper():
+        upper += 1
+    elif ch.islower():
+        lower += 1
+print("Uppercase =", upper)
+print("Lowercase =", lower)

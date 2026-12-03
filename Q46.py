@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(1, 21):
-    if i % 3 == 0:
-        continue
-    print(i, end=" ")
-print()
+values = ("Python", "C", "Java", "C++", "JavaScript")
+print("First:", values[0])
+print("Last:", values[-1])
+print("Second:", values[1])

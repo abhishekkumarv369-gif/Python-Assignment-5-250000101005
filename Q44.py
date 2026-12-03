@@ -3,7 +3,10 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(1, 6):
-    for j in range(1, 6):
-        print("(", i, ",", j, ")", end=" ")
-    print()
+a = [1, 2, 3]
+b = a.copy()
+c = a
+a.append(4)
+print("Original:", a)
+print("Using copy():", b)
+print("Direct assignment:", c)

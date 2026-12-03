@@ -3,5 +3,5 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = int(input("Enter an integer: "))
-print("Last digit =", abs(n) % 10)
+text = input("Enter a string: ")
+print(text.replace(" ", ""))

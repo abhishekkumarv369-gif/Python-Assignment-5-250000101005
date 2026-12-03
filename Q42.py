@@ -3,7 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(1, 6):
-    for j in range(1, i + 1):
-        print(j, end="")
-    print()
+numbers = [1, 2, 2, 3, 2, 4]
+value = int(input("Enter element: "))
+print("Frequency =", numbers.count(value))

@@ -3,11 +3,10 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = abs(int(input("Enter a number: ")))
-count = 0
-if n == 0:
-    count = 1
-while n > 0:
-    count += 1
-    n //= 10
-print("Number of digits =", count)
+numbers = [10, 40, 20, 50, 30, 50]
+unique = list(set(numbers))
+unique.sort()
+if len(unique) >= 2:
+    print("Second largest =", unique[-2])
+else:
+    print("Second largest does not exist")

@@ -3,6 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = 8
-print("Left shift =", n << 1)
-print("Right shift =", n >> 1)
+sentence = input("Enter a sentence: ")
+words = sentence.split()
+print(words)

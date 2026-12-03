@@ -3,9 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = abs(int(input("Enter a number: ")))
-total = 0
-while n > 0:
-    total += n % 10
-    n //= 10
-print("Sum of digits =", total)
+numbers = [1, 2, 2, 3, 4, 3, 5]
+unique = []
+for n in numbers:
+    if n not in unique:
+        unique.append(n)
+print(unique)

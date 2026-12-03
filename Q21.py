@@ -3,10 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = float(input("Enter a number: "))
-if n > 0:
-    print("Positive")
-elif n < 0:
-    print("Negative")
-else:
-    print("Zero")
+print("First line\nSecond line")
+print("Name\tMarks")
+print("Backslash: \\")

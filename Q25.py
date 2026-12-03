@@ -3,8 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-year = int(input("Enter year: "))
-if year % 400 == 0 or (year % 4 == 0 and year % 100 != 0):
-    print("Leap year")
+a = input("Enter first string: ")
+b = input("Enter second string: ")
+if a.lower() == b.lower():
+    print("Strings are equal ignoring case")
 else:
-    print("Not a leap year")
+    print("Strings are different")

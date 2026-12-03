@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = int(input("Enter a non-negative number: "))
-factorial = 1
-for i in range(1, n + 1):
-    factorial *= i
-print("Factorial =", factorial)
+numbers = [10, 20, 30, 40, 50]
+position = int(input("Enter index to remove: "))
+if 0 <= position < len(numbers):
+    numbers.pop(position)
+print(numbers)

@@ -3,8 +3,7 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = 6
-b = 3
-print("AND =", a & b)
-print("OR =", a | b)
-print("XOR =", a ^ b)
+sentence = input("Enter a sentence: ")
+old = input("Word to replace: ")
+new = input("New word: ")
+print(sentence.replace(old, new))

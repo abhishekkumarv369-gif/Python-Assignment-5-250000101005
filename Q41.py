@@ -3,7 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(1, 6):
-    for j in range(i):
-        print("*", end="")
-    print()
+numbers = [10, 20, 30, 40, 50, 60]
+print(numbers[1:4])
+print(numbers[:3])
+print(numbers[2:])
+print(numbers[::2])
+print(numbers[::-1])

@@ -3,11 +3,11 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = float(input("Enter first number: "))
-b = float(input("Enter second number: "))
-if a > b:
-    print("Greatest =", a)
-elif b > a:
-    print("Greatest =", b)
-else:
-    print("Both are equal")
+single = 'Python'
+double = "Programming"
+triple = """This is
+a triple quoted
+string."""
+print(single)
+print(double)
+print(triple)

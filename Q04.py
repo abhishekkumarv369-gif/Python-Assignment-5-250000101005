@@ -3,18 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = 10
-a += 5
-print("+= :", a)
-a -= 2
-print("-= :", a)
-a *= 3
-print("*= :", a)
-a /= 2
-print("/= :", a)
-a //= 2
-print("//= :", a)
-a %= 3
-print("%= :", a)
-a **= 2
-print("**= :", a)
+text = input("Enter a string: ")
+reverse = ""
+for ch in text:
+    reverse = ch + reverse
+print("Reversed string =", reverse)

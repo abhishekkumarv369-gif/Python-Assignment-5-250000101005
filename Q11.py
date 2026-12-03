@@ -3,6 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-a = 10
-b = 20
-print(a == b, a != b, a > b, a < b, a >= b, a <= b)
+text = input("Enter a string: ")
+ch = input("Enter character to count: ")
+print("Occurrences =", text.count(ch))

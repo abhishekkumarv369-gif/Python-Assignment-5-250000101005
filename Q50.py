@@ -3,7 +3,9 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(5, 0, -1):
-    for j in range(i):
-        print("*", end="")
-    print()
+a = {1, 2, 3, 4}
+b = {3, 4, 5, 6}
+print("Union:", a | b)
+print("Intersection:", a & b)
+print("Difference:", a - b)
+print("Symmetric difference:", a ^ b)

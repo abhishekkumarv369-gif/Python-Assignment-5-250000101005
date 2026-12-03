@@ -1,11 +1,11 @@
-# Python Programming Assignment 2
+# Python Programming Assignment 3
 
 **Student:** Abhishek Kumar  
 **Roll Number:** 250000101005  
 **Course:** B.Tech CSE, 2nd Year, Section A  
 **University:** Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-This repository contains 50 beginner-level Python programs for Assignment 2.  
+This repository contains 50 beginner-level Python programs for Assignment 3.  
 Each question is saved in a separate file named `Q01.py` through `Q50.py`.
 
 Run a program using:

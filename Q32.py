@@ -3,6 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-for i in range(2, 101, 2):
-    print(i, end=" ")
-print()
+numbers = [1, 2, 3]
+for i in range(5):
+    value = int(input("Enter a number: "))
+    numbers.append(value)
+print(numbers)

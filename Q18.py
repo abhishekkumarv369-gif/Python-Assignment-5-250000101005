@@ -3,6 +3,13 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-items = [10, 20, 30, 40]
-print(20 in items)
-print(50 not in items)
+sentence = input("Enter a sentence: ")
+words = sentence.split()
+if words:
+    longest = words[0]
+    for word in words:
+        if len(word) > len(longest):
+            longest = word
+    print("Longest word =", longest)
+else:
+    print("No words entered")

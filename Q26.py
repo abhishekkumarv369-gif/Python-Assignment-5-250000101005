@@ -3,8 +3,6 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-age = int(input("Enter your age: "))
-if age >= 18:
-    print("Eligible to vote")
-else:
-    print("Not eligible to vote")
+numbers = [10, 20, 30, 40, 50, 60, 70, 80, 90, 100]
+for n in numbers:
+    print(n)

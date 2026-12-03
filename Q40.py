@@ -3,16 +3,10 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-start = int(input("Enter starting number: "))
-end = int(input("Enter ending number: "))
-for n in range(start, end + 1):
-    prime = True
-    if n < 2:
-        prime = False
-    for i in range(2, n):
-        if n % i == 0:
-            prime = False
-            break
-    if prime:
-        print(n, end=" ")
-print()
+a = [1, 2, 3, 4]
+b = [3, 4, 5, 6]
+common = []
+for n in a:
+    if n in b and n not in common:
+        common.append(n)
+print(common)

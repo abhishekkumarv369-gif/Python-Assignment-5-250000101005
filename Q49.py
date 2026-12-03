@@ -3,9 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-i = 1
-while i <= 5:
-    print(i)
-    i += 1
-else:
-    print("While loop completed")
+values = (10, 20, 30)
+print("Original tuple:", values)
+# Tuples cannot be changed directly.
+new_values = values[:1] + (99,) + values[2:]
+print("Modified tuple:", new_values)

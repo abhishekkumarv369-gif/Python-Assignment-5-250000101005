@@ -3,8 +3,8 @@
 # Course: B.Tech CSE, 2nd Year, Section A
 # University: Veer Madho Singh Bhandari Uttarakhand Technical University, Dehradun
 
-n = int(input("Enter N: "))
-total = 0
-for i in range(1, n + 1):
-    total += i
-print("Sum =", total)
+numbers = [10, 20, 30, 20, 40]
+value = int(input("Enter element to remove: "))
+if value in numbers:
+    numbers.remove(value)
+print(numbers)
